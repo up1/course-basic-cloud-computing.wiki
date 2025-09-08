@@ -17,3 +17,9 @@ However, the bank wants to leverage cloud automation for development and testing
 A retail chain wants to build an AI-powered recommendation system for its online shoppers. 
 The company already has developers skilled in machine learning but does not want to manage servers or infrastructure.
 ```
+
+## 4. Government Health Records
+```
+A national government plans to digitize health records. 
+Data privacy and national security laws mandate that sensitive data must remain in-country and be tightly controlled.
+```
