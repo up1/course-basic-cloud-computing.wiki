@@ -23,3 +23,9 @@ The company already has developers skilled in machine learning but does not want
 A national government plans to digitize health records. 
 Data privacy and national security laws mandate that sensitive data must remain in-country and be tightly controlled.
 ```
+
+## 5. Disaster Recovery for a Manufacturing Firm
+```
+A manufacturing firm wants a reliable disaster recovery (DR) solution. 
+They run their ERP system in their own data center but need a backup infrastructure that can be quickly activated during outages.
+```
