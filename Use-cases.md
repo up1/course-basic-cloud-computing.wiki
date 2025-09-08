@@ -11,3 +11,9 @@ A large bank needs to modernize its 20-year-old core banking system.
 Due to strict compliance and data security requirements, customer data must remain on-premises. 
 However, the bank wants to leverage cloud automation for development and testing environments.
 ```
+
+## 3. Retail Company AI Recommendation Engine
+```
+A retail chain wants to build an AI-powered recommendation system for its online shoppers. 
+The company already has developers skilled in machine learning but does not want to manage servers or infrastructure.
+```
